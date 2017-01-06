@@ -4,6 +4,7 @@
 Not sure we have any yet but they'd go here if we did. I.e. Put in links to where it is on openc2.org and were the google doc for it is as well.
 
 ## 2. Documents going thru approval
+### 2.1 Language Description Document (LDD)
 The LDD is a normative document which blah blah
 The LDD is currently under consideration for approval and is version 1.0 release candidate 3
 
@@ -11,6 +12,10 @@ Links to LDD release candidate 3 should go here
 * Language Description Document 1.0rc3
     + link to doc here
     + link to PDF version here?
+### 2.2 Draft Oasis Technical Committee Charter
+Blah blah on joining oasis
+* link to draft charter
+[Draft TC Charter][https://docs.google.com/document/d/1jUiDFPibPF_trjb_LF1WHnnLJD0tCkPSyxVpLzaU37I/]
 
 ## 3. Draft Documents
 
