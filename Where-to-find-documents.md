@@ -1,4 +1,9 @@
 # Where to find OpenC2 Documents
+Put some text here on what we have and when to use which:
+* github - several repos (see [Repo Guide](https://github.com/OpenC2-org/openc2-org/wiki/Repo-Guide) is for documents and code under change control
+* github wiki - for working out stuff and also for general info (eg this page)
+* google docs - for drafts. The main directory is {fill in an put in link}.
+* openc2 website - for general public, including approved docs
 
 ## 1. Approved Documents
 Not sure we have any yet but they'd go here if we did. I.e. Put in links to where it is on openc2.org and were the google doc for it is as well.
