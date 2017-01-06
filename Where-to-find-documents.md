@@ -15,7 +15,7 @@ Links to LDD release candidate 3 should go here
 ### 2.2 Draft Oasis Technical Committee Charter
 Blah blah on joining oasis
 * link to draft charter
-[Draft TC Charter][https://docs.google.com/document/d/1jUiDFPibPF_trjb_LF1WHnnLJD0tCkPSyxVpLzaU37I/]
+[Draft TC Charter](https://docs.google.com/document/d/1jUiDFPibPF_trjb_LF1WHnnLJD0tCkPSyxVpLzaU37I/)
 
 ## 3. Draft Documents
 
