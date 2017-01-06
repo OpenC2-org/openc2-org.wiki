@@ -6,4 +6,8 @@ Blah blah about how to use wiki
 
 See (how to put in link to doc list) for a list of all the documents (both approved, in-process, and under development).
 
+See (some page we need to make) for how we use github issues
+
+See (some page we need to make) for work that needs to be on this wiki (please help us)
+
 See (some page we haven't made yet) for (whatever)
