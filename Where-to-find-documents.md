@@ -19,7 +19,7 @@ Links to LDD release candidate 3 should go here
     + link to PDF version here?
 
 ### 2.2 Draft Oasis Technical Committee Charter
-Blah blah on joining oasis
+Intent is this group to join oasis (see [Path to Standardization](https://github.com/OpenC2-org/openc2-org/wiki/Path-to-Standardization) ) as a Technical Committee. To do so, we need to draft a charter. 
 * [Draft TC Charter](https://docs.google.com/document/d/1jUiDFPibPF_trjb_LF1WHnnLJD0tCkPSyxVpLzaU37I/)
 
 ## 3. Draft Documents
