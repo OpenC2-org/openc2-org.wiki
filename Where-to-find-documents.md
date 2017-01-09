@@ -17,6 +17,7 @@ Links to LDD release candidate 3 should go here
 * Language Description Document 1.0rc3
     + link to doc here
     + link to PDF version here?
+
 ### 2.2 Draft Oasis Technical Committee Charter
 Blah blah on joining oasis
 * [Draft TC Charter](https://docs.google.com/document/d/1jUiDFPibPF_trjb_LF1WHnnLJD0tCkPSyxVpLzaU37I/)
