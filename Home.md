@@ -1,3 +1,5 @@
+[[images/net.jpg]]
+
 Welcome to the openc2-org wiki!
 
 Blah blah about openc2
