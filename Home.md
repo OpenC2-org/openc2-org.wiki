@@ -1,3 +1,6 @@
+## OpenC2
+*The greatest automated response doodad since sliced bread*
+
 [[images/net.jpg]]
 
 Welcome to the openc2-org wiki!
