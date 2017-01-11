@@ -19,4 +19,4 @@ See (some page we need to make) for work that needs to be on this wiki (please h
 
 See (some page we haven't made yet) for (whatever)
 
-<p><img src="/OpenC2-org/openc2-org/wiki/images/network-man2.png" alt="Net guy" height=158 width=236 align=middle></p>
+<p><center><img src="/OpenC2-org/openc2-org/wiki/images/network-man2.png" alt="Net guy" height=158 width=236></center></p>
