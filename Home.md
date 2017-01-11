@@ -20,4 +20,4 @@ See (some page we need to make) for work that needs to be on this wiki (please h
 See (some page we haven't made yet) for (whatever)
 
 <img src="wiki/images/px1.png" width=200>
-<img src="wiki/images/network-man2.png" alt="Net guy" height=158 width=236>
+<img id="foo" src="wiki/images/network-man2.png" alt="Net guy" height=158 width=236>
