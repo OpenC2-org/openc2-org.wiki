@@ -1,4 +1,3 @@
-## OpenC2
 *The greatest automated response doodad since sliced bread*
 
 [[images/net.jpg]]
