@@ -5,6 +5,7 @@
 Welcome to the openc2-org wiki!
 
 Blah blah about openc2:
+
 [[images/network-man1.jpg]]
 
 Blah blah about how to use wiki
@@ -16,4 +17,5 @@ See (some page we need to make) for how we use github issues
 See (some page we need to make) for work that needs to be on this wiki (please help us)
 
 See (some page we haven't made yet) for (whatever)
-[images/network-man2.jpg]]
+
+[[images/network-man2.jpg]]
