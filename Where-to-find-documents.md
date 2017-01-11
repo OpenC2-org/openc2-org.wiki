@@ -15,7 +15,7 @@ The LDD is currently under consideration for approval and is version 1.0 release
 
 Links to LDD release candidate 3 should go here
 * Language Description Document 1.0rc3
-    + link to doc here
+    + [.doc][documents/ldd]
     + link to PDF version here?
 
 ### 2.2 Draft Oasis Technical Committee Charter
