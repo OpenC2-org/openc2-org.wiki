@@ -22,5 +22,5 @@ See (some page we haven't made yet) for (whatever)
 <img src="wiki/images/px1.png" width=200>
 <img id="foo" src="wiki/images/network-man2.png" alt="Net guy" height=158 width=236>
 
-<img src="wiki/images/px1.png" width=200>
+<img src="wiki/images/px1.png" height=1 width=200>
 *"What's in your network?"*
