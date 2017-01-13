@@ -11,7 +11,7 @@ Tentatively, we have agreed that we should be our own Technical Committee rather
 Proposed tasks are presented in the table.  Request member comments and volunteers.  
 
 * Create Charter:  A draft is posted at https://drive.google.com/drive/folders/0B2A_XQu_O5s-SmpXVDl4YVVPZmM .  Joe Brule will act as editor for the charter
-* Identify Co-chair for the proposed TC.  (Maximum of two) 
+* Identify Co-chairs for the proposed TC.  (Maximum of two) 
 * Identify Secretary for the proposed TC. 
 * Transition the Language Description Document from 'Release Candidate' to 'Draft'.  Jason Romano will act as editor of the LDD
 * Announce Date, Time and venue for the Kickoff meeting
