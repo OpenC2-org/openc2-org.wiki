@@ -13,10 +13,14 @@ Not sure we have any yet but they'd go here if we did. I.e. Put in links to wher
 The LDD is a normative document which blah blah
 The LDD is currently under consideration for approval and is version 1.0 release candidate 3
 
-Links to LDD release candidate 3 should go here
-* Language Description Document 1.0rc3
-    + [.doc][documents/ldd]
-    + link to PDF version here?
+* LDD v1.0 rc1:
+[.doc](https://github.com/OpenC2-org/openc2-org/blob/master/language-description/OpenC2%20Language%20Description%20Document_RCv1.0.docx),
+[.pdf](https://github.com/OpenC2-org/openc2-org/blob/master/language-description/OpenC2%20Language%20Description%20Document_RCv1.0.pdf)
+
+* LDD v1.0 rc3:
+    + [Working files](https://drive.google.com/drive/folders/0B2A_XQu_O5s-RVgtUUpUZ2FQVmc)
+    + .doc TBSL
+    + .pdf TBSL
 
 ### 2.2 Draft Oasis Technical Committee Charter
 Intent is this group to join oasis (see [Path to Standardization](https://github.com/OpenC2-org/openc2-org/wiki/Path-to-Standardization) ) as a Technical Committee. To do so, we need to draft a charter. 
