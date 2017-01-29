@@ -7,6 +7,9 @@ Put events you know about so others will be aware and can hopefully attend.
         - Bret Jordan, Joe Brule
         - 9AM Feb-17
         - https://www.rsaconference.com/events/us17/agenda/sessions/7099-modern-cyber-defense-with-automated-real-time
+* IACD Community Day, JHU/APL, Mar-23 
+    + I'm presuming openc2 will be discussed and someone will edit this with the title(s)
+    + https://secwww.jhuapl.edu/iacdcommunityday/EventInformation
 * Erlang Factory, SF, March 23-24
     + “Responding to Cyber Attack at Machine Speed”
         - Duncan Sparrell
