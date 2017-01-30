@@ -25,6 +25,8 @@ Hopefully people have submitted and are awaiting acceptance or this can also inc
     + OpenC2 may be a Assoiciation Sponsor
     + “Economics of Cyber Attack/Defense at Machine Speed”
         - Duncan Sparrell
+    + Evaluating Security Automation and Orchestration - maturity models and use cases
+        - Sourabh Satish
     + Anyone else submit? 
 
 ##3. Events to submit to
