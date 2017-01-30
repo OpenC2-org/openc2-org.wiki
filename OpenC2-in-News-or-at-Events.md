@@ -30,26 +30,29 @@ Hopefully people have submitted and are awaiting acceptance or this can also inc
 ##3. Events to submit to
 Submit to one of the following:
 * ISSA International 2017, San Diego, Oct 10-11
-o	CFP now open, closes 2/28
-o	https://app.jiffyevents.com/s/e1h201v121q8
+    + CFP now open, closes 2/28
+    + https://app.jiffyevents.com/s/e1h201v121q8
 * O’Reilly Security, NYC, Oct 29 – Nov 1
-o	Twitterverse has CFP opening any moment
+    + Twitterverse has CFP opening any moment
 * Rochester Security Summit, Rochester, NY, dates?
 * BSidesROC, Rochester, NY, April 22
-o	CFP open now, closes Mar-17
+    + CFP open now, closes Mar-17
 * BSidesDC, DC, Oct 6-8
-o	http://www.bsidesdc.org/
+    + http://www.bsidesdc.org/
 * BSidesCharm, Baltimore, 4/29-30
-o	http://www.bsidescharm.com/
-o	CFP closed 
+    + http://www.bsidescharm.com/
+    + CFP closed 
 * DerbyCon, Louisville, KY Sep 21-25
-o	https://www.derbycon.com/
+    + https://www.derbycon.com/
 * DefCon, Las Vegas, Jul 27-30
-o	https://www.defcon.org
-o	CFP open?
+    + https://www.defcon.org
+    + CFP open?
 * Blackhat, Las Vegas, Jul 22-27
-o	https://www.blackhat.com/us-17/
-o	CFP coming soon 	
+    + https://www.blackhat.com/us-17/
+    + CFP coming soon 	
 
 ##4. Past
 Events move from Section 1 once they have passed. This is particularly useful for events that were videotaped and/or the slides are available online.
+* IACD Community Day, JHU/APL, Oct-3, 2016
+    + Video of talk on openc2 by Joe Brule 
+    + https://secwww.jhuapl.edu/iacdcommunityday/Resources/16-03072_IACDCommunityDay_Part2a_V2_JoeBrule_Open2C_720p.mp4
