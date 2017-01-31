@@ -48,14 +48,13 @@ Is this still active? Should it be public?
 * Private
 Keep?
 
-
 <table><tr>
 <td class=red>Fee</td>
 <td id=blue>Fie</td>
+<td>Foe</td>
 </tr><tr>
 <td style="color:red;background-color:cyan">foo</td>
-<td>bar</td>
+<td colspan="2" style="text-align:center"><b>bar</b></td>
+</tr><tr>
+<td colspan="3"><center>mmm</center></td>
 </tr></table>
-
-
-
