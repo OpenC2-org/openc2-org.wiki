@@ -49,6 +49,13 @@ Is this still active? Should it be public?
 Keep?
 
 
+<table><tr>
+<td class=red>Fee</td>
+<td id=blue>Fie</td>
+</tr><tr>
+<td style="color:red;background-color:cyan">foo</td>
+<td>bar</td>
+</tr></table>
 
 
 
