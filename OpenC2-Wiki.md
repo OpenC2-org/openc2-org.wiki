@@ -1,6 +1,5 @@
-**Open Command and Control (OpenC2):**
-
-**A Forum to Promote Global Development and Adoption of Command and Control.**
+#Open Command and Control (OpenC2):
+*A Forum to Promote Global Development and Adoption of Command and Control.*
 
 ![OpenC2 Banner](https://github.com/OpenC2-org/openc2-org/blob/master/graphics/oc2-banner.png)
 
