@@ -14,27 +14,27 @@ Ask for permission if you want to help improve the openc2.org website.
 ## docs-pub
 * https://github.com/OpenC2-org/docs-pub
 
-blah blah
+
 
 ## OrchID
 * https://github.com/OpenC2-org/OrchID
 
-blah blah
+
 
 ## openc2-yuuki
 * https://github.com/OpenC2-org/openc2-yuuki
 
-blah blah
+
 
 ## g2-openc2
 * https://github.com/OpenC2-org/g2-openc2
 
-blah blah
+
  
 ## ocas
 * https://github.com/OpenC2-org/ocas
 
-blah blah
+
 
 ## subgroup-stix 
 * Private
