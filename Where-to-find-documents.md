@@ -20,7 +20,7 @@ The LDD is currently under consideration for approval and is version 1.0 release
 * LDD v1.0 rc3:
     + [Working files](https://drive.google.com/drive/folders/0B2A_XQu_O5s-RVgtUUpUZ2FQVmc)
     + .doc TBSL
-    + .pdf TBSL
+    + [.pdf](https://drive.google.com/file/d/0B2A_XQu_O5s-NUh5V0cxWjBzMWc/view)
 
 ### 2.2 Draft Oasis Technical Committee Charter
 Intent is this group to join oasis (see [Path to Standardization](https://github.com/OpenC2-org/openc2-org/wiki/Path-to-Standardization) ) as a Technical Committee. To do so, we need to draft a charter. 
