@@ -6,13 +6,13 @@ Several member organizations have developed one or more prototype implementation
 The forum is in the process of defining a set of Actuator Profiles, however they are in a pre-draft state.  The profiles will be added as they are matured.  
 
 The following is a list of current prototype implementations. Please take a look, use, contribute, provide feedback, or grow your own and add it here.
-- [Ocas](https://github.com/OpenC2-org/ocas#intro): Ocas is an OTP application written in Erlang.  Erlang implementations are scalable and fault tolerant. Created by s-Fractal.
--[Yuuki](https://github.com/OpenC2-org/openc2-yuuki): Yuuki was written in Python and utilizes multiple dispatch on type rather than classical objects. Multiple dispatch on type is more efficient and avoids complex object inheritance models. Created by the University of Maryland.  
-- [OrchID](https://github.com/OpenC2-org/OrchID): OrchID is an OpenC2 proxy written in Python and built in Django 1.10.2.  OrchID utilizes multiple dispatch on type and supports multiple actuators. Created by Zepko. 
-- IACD Course of Action (Link to be supplied in the near future): Implements 15 OpenC2 actions issued to nine actuators. Implemented in Java.  Created by JHU/APL.  
-- CTIA Broker (Link to be supplied in the near future): Orchestrator issues DENY and ALLOW to Cisco ASA based on Cisco Threat Intelligence API update. Created by Cisco.  
-- [Software Defined Networking (SDN)](https://github.com/sdnc2): Maps OpenC2 Actions to OpenFlow commands utilized by SDN controllers. Based on an early version of the LDD. Created by SPAWAR
-- [Pub/Sub Prototype](https://github.com/OpenC2-org/g2-openc2): A publish/subscribe prototype written in C and developed on HardenedBSD. This was the first prototype produced by the OpenC2 Forum and is based on an early version of the LDD. Created by G-2.   
+* [Ocas](https://github.com/OpenC2-org/ocas#intro): Ocas is an OTP application written in Erlang.  Erlang implementations are scalable and fault tolerant. Created by s-Fractal.
+* [Yuuki](https://github.com/OpenC2-org/openc2-yuuki): Yuuki was written in Python and utilizes multiple dispatch on type rather than classical objects. Multiple dispatch on type is more efficient and avoids complex object inheritance models. Created by the University of Maryland.  
+* [OrchID](https://github.com/OpenC2-org/OrchID): OrchID is an OpenC2 proxy written in Python and built in Django 1.10.2.  OrchID utilizes multiple dispatch on type and supports multiple actuators. Created by Zepko. 
+* IACD Course of Action (Link to be supplied in the near future): Implements 15 OpenC2 actions issued to nine actuators. Implemented in Java.  Created by JHU/APL.  
+* CTIA Broker (Link to be supplied in the near future): Orchestrator issues DENY and ALLOW to Cisco ASA based on Cisco Threat Intelligence API update. Created by Cisco.  
+* [Software Defined Networking (SDN)](https://github.com/sdnc2): Maps OpenC2 Actions to OpenFlow commands utilized by SDN controllers. Based on an early version of the LDD. Created by SPAWAR
+* [Pub/Sub Prototype](https://github.com/OpenC2-org/g2-openc2): A publish/subscribe prototype written in C and developed on HardenedBSD. This was the first prototype produced by the OpenC2 Forum and is based on an early version of the LDD. Created by G-2.   
 
 
 
