@@ -1,6 +1,6 @@
 Several member organizations have developed one or more prototype implementations of the OpenC2 language using the following resources:
 * [Language Description Document](http://openc2.org/docs/language-description-document_v1.0.0-rc.3.pdf): Provides a lexicon including the definition of the actions, syntax, modifiers etc. 
-* [JSON Abstract Encoding Notation (JAEN) Definition, Encoder/Decoder and Test Suite](https://github.com/OpenC2-org/jaen):  Specifies the command regardless of the encoding. The encoder/decoder supports four different JSON formats. All of the current prototype implementations have chosen JSON encoding of the commands.  
+* [JSON Abstract Encoding Notation (JAEN) Definition, Encoder/Decoder and Test Suite](https://github.com/OpenC2-org/jaen): JAEN is a schema language used to specify data structures (including OpenC2 commands) independently of the formats used to serialize those structures. The JAEN package includes a message validator and encoder/decoder  that currently supports multiple JSON message formats, but can be extended to XML and binary formats. All of the current prototype implementations have chosen JSON encoding of the commands.  
 * Library of Sample Commands (Link to be supplied): A set of valid JSON encoded OpenC2 commands
 
 The forum is in the process of defining a set of Actuator Profiles, however they are in a pre-draft state.  The profiles will be added as they are matured.  
