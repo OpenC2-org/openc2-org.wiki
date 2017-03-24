@@ -2,7 +2,8 @@ This page is where to put openc2 making the news or being talked about at a conf
 
 ##1. Upcoming Planned Events
 Put events you know about so others will be aware and can hopefully attend.
-    + next
+
+* next
 
 ##2. Upcoming Events OpenC2 talks submitted
 Hopefully people have submitted and are awaiting acceptance or this can also include ones the CFP is not open yet so people can be aware they can submit.
