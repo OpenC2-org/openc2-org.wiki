@@ -2,19 +2,6 @@ This page is where to put openc2 making the news or being talked about at a conf
 
 ##1. Upcoming Planned Events
 Put events you know about so others will be aware and can hopefully attend.
-* RSA, SF,  Feb 13-17
-    + “Modern Cyber Defense with Automated Real-Time”
-        - Bret Jordan, Joe Brule
-        - 9AM Feb-17
-        - https://www.rsaconference.com/events/us17/agenda/sessions/7099-modern-cyber-defense-with-automated-real-time
-* IACD Community Day, JHU/APL, Mar-23 
-    + I'm presuming openc2 will be discussed and someone will edit this with the title(s)
-    + https://secwww.jhuapl.edu/iacdcommunityday/EventInformation
-* Erlang Factory, SF, March 23-24
-    + “Responding to Cyber Attack at Machine Speed”
-        - Duncan Sparrell
-        - TDB March-23 or 24
-        - http://www.erlang-factory.com/sfbay2017/duncan-sparrell.html
     + next
 
 ##2. Upcoming Events OpenC2 talks submitted
@@ -55,6 +42,20 @@ Submit to one of the following:
 
 ##4. Past
 Events move from Section 1 once they have passed. This is particularly useful for events that were videotaped and/or the slides are available online.
+* Erlang Factory, SF, March 23-24
+    + “Responding to Cyber Attack at Machine Speed”
+        - Duncan Sparrell
+        - March-23
+        - video: https://youtu.be/F073GDdAHBQ
+        - abstract: http://www.erlang-factory.com/sfbay2017/duncan-sparrell.html
+* IACD Community Day, JHU/APL, Mar-23 
+    + I'm presuming openc2 will be discussed and someone will edit this with the title(s)
+    + https://secwww.jhuapl.edu/iacdcommunityday/EventInformation
+* RSA, SF,  Feb 13-17
+    + “Modern Cyber Defense with Automated Real-Time”
+        - Bret Jordan, Joe Brule
+        - 9AM Feb-17
+        - https://www.rsaconference.com/events/us17/agenda/sessions/7099-modern-cyber-defense-with-automated-real-time
 * IACD Community Day, JHU/APL, Oct-3, 2016
     + Video of talk on openc2 by Joe Brule 
     + https://secwww.jhuapl.edu/iacdcommunityday/Resources/16-03072_IACDCommunityDay_Part2a_V2_JoeBrule_Open2C_720p.mp4
