@@ -6,6 +6,11 @@ OpenC2.org has several repo's here on it's github site and this page is a guide 
 main one. put better description of what belongs in it and what doesn't
 rename?
 
+## OpenC2-org/jaen
+* https://github.com/OpenC2-org/jaen
+
+Message validation toolkit and OpenC2 schema.
+
 ## openc2-org.github.io
 * private
 This private repository contains the source for the openc2.org website.
