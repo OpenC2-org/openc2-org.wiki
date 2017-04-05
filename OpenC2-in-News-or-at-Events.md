@@ -10,7 +10,7 @@ Hopefully people have submitted and are awaiting acceptance or this can also inc
 
 * Borderless Cyber, NYC, June 21-22
     + CFP closed, Acceptances yet to be announced
-    + OpenC2 may be a Assoiciation Sponsor
+    + OpenC2 may be a Association Sponsor
     + “Economics of Cyber Attack/Defense at Machine Speed”
         - Duncan Sparrell
     + Evaluating Security Automation and Orchestration - maturity models and use cases
