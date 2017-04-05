@@ -15,7 +15,8 @@ Hopefully people have submitted and are awaiting acceptance or this can also inc
         - Duncan Sparrell
     + Evaluating Security Automation and Orchestration - maturity models and use cases
         - Sourabh Satish
-    + Anyone else submit? 
+    + Neal Ziring delivering closing keynote
+    + http://us17.borderlesscyber.org/en/ 
 
 ##3. Events to submit to
 Submit to one of the following:
