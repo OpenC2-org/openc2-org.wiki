@@ -3,11 +3,6 @@ This page is where to put openc2 making the news or being talked about at a conf
 ##1. Upcoming Planned Events
 Put events you know about so others will be aware and can hopefully attend.
 
-* next
-
-##2. Upcoming Events OpenC2 talks submitted
-Hopefully people have submitted and are awaiting acceptance or this can also include ones the CFP is not open yet so people can be aware they can submit.
-
 * * BSidesROC, Rochester, NY, April 22
     + "Responding to Cyber Attack at Machine Speed" 
        - by Duncan Sparrell
@@ -19,6 +14,11 @@ Hopefully people have submitted and are awaiting acceptance or this can also inc
         - http://us17.borderlesscyber.org/en/program-schedule/program/5/defense-at-machine-speed
     + Neal Ziring delivering closing keynote
     + http://us17.borderlesscyber.org/en/ 
+* next
+
+##2. Upcoming Events OpenC2 talks submitted
+Hopefully people have submitted and are awaiting acceptance or this can also include ones the CFP is not open yet so people can be aware they can submit.
+
 
 ##3. Events to submit to
 Submit to one of the following:
