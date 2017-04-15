@@ -8,13 +8,15 @@ Put events you know about so others will be aware and can hopefully attend.
 ##2. Upcoming Events OpenC2 talks submitted
 Hopefully people have submitted and are awaiting acceptance or this can also include ones the CFP is not open yet so people can be aware they can submit.
 
+* * BSidesROC, Rochester, NY, April 22
+    + "Responding to Cyber Attack at Machine Speed" 
+       - by Duncan Sparrell
+       - https://www.bsidesroc.com/schedule/talks/#Responding-to-Cyber-Attack-at-Machine-Speed
 * Borderless Cyber, NYC, June 21-22
-    + CFP closed, Acceptances yet to be announced
-    + OpenC2 may be a Association Sponsor
-    + “Economics of Cyber Attack/Defense at Machine Speed”
+    + OpenC2 is an Association Sponsor
+    + “Defense at Machine Speed”
         - Duncan Sparrell
-    + Evaluating Security Automation and Orchestration - maturity models and use cases
-        - Sourabh Satish
+        - http://us17.borderlesscyber.org/en/program-schedule/program/5/defense-at-machine-speed
     + Neal Ziring delivering closing keynote
     + http://us17.borderlesscyber.org/en/ 
 
@@ -26,8 +28,6 @@ Submit to one of the following:
 * O’Reilly Security, NYC, Oct 29 – Nov 1
     + Twitterverse has CFP opening any moment
 * Rochester Security Summit, Rochester, NY, dates?
-* BSidesROC, Rochester, NY, April 22
-    + CFP open now, closes Mar-17
 * BSidesDC, DC, Oct 6-8
     + http://www.bsidesdc.org/
 * BSidesCharm, Baltimore, 4/29-30
@@ -44,6 +44,7 @@ Submit to one of the following:
 
 ##4. Past
 Events move from Section 1 once they have passed. This is particularly useful for events that were videotaped and/or the slides are available online.
+* openC2 mentioned in http://www.activecyber.net/activecyber-interviews-oliver-friedrichs-ceo-phantom-security-orchestration/
 * Erlang Factory, SF, March 23-24
     + “Responding to Cyber Attack at Machine Speed”
         - Duncan Sparrell
