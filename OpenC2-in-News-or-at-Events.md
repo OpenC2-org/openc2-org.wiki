@@ -3,7 +3,7 @@ This page is where to put openc2 making the news or being talked about at a conf
 ##1. Upcoming Planned Events
 Put events you know about so others will be aware and can hopefully attend.
 
-* * BSidesROC, Rochester, NY, April 22
+* BSidesROC, Rochester, NY, April 22
     + "Responding to Cyber Attack at Machine Speed" 
        - by Duncan Sparrell
        - https://www.bsidesroc.com/schedule/talks/#Responding-to-Cyber-Attack-at-Machine-Speed
